@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Workforce Analytics Dashboard — Day 7
 
 An advanced, fully functional Workforce Analytics Dashboard built with React, TypeScript, and Vite. This extends the Day 5 design system and the Day 6 application shell/architecture into a complete, data-driven experience.
@@ -124,3 +125,6 @@ _Fill in for your team's submission:_
 - Wire the `Employees`, `Departments`, and `Risk Analysis` nav pages to the same data layer (currently placeholders, unchanged from Day 6) if the team wants dedicated deep-dive pages beyond the main Dashboard.
 - Add end-to-end (Playwright/Cypress) tests to complement the current unit/integration suite.
 - Connect to a real workforce API in place of `mockEmployees.ts` when a backend is available.
+=======
+# workforce-analytics-day14
+>>>>>>> 685062cd337577deadff72cd3629f5a398511a26
